@@ -1,0 +1,2 @@
+# STUDENT-PERFORMANCE-DASHBOARD-3rd-TERM-ANALYSIS
+This Student Performance Dashboard to provide a clear, data-driven view of a classroom’s 3rd-term academic performance. With 21 students (11 male, 10 female), the dashboard visualizes individual scores, gender distribution, and key trends to help educators, parents, and administrators quickly identify strengths, gaps, and opportunities for support.
