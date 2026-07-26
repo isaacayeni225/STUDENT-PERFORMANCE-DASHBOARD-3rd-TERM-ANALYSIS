@@ -3,6 +3,8 @@ This Student Performance Dashboard to provide a clear, data-driven view of a cla
 
 This tool transforms raw performance data into actionable insights, enabling targeted interventions and celebrating top achievers.
 
+![image alt](https://github.com/isaacayeni225/STUDENT-PERFORMANCE-DASHBOARD-3rd-TERM-ANALYSIS/blob/main/Screenshot%20(41).png?raw=true)
+
 ## Key Metrics
 1. Total Students: 21
 
